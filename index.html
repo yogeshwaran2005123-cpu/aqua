@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+<body>
+    <div class="cotainter">
+        <header>
+            <nav>
+                <a href="#"><div class="brand">AQUA NOVA</div></a>
+            
+            <ul>
+                <li><a href="#Home">Home</a></li>
+                <li><a href="#About">About</a></li>
+                <li><a href="#Product">Product</a></li>
+                <li><a href="#Blog">Blog</a></li>
+                <li><a href="#contacts">Contacts</a></li>
+                <li><a href="./login.html">Login</a></li>
+                <li><a href="./signup.html"></a></li>
+            </ul> 
+            
+            <a href="#"><ion-icon name="cart-outline"></ion-icon></a>
+            <a href="#"><ion-icon name="search-circle-outline"></ion-icon></a>
+
+             <a href="#" id="burger" onclick="showmenu()"><ion-icon name="menu-outline"></ion-icon></a>
+            </nav>
+        </header>
+    <div class="Home" id="Home">
+        <div class="homepage">
+            <div class="leftcontent">
+                <h1>Mineral water</h1>
+                <h2>FOR EVERY DAY</h2>
+                <p>Vestibulum non nisi tincidunt, pulvinar nibh sed, accumsan dui. In purus dolor, lobortis eget sapien qui</p>
+                <button>Make order</button>
+            </div>
+
+            <div class="rightcontent">
+                <img src="./water.png" alt="img ">
+            </div>
+        </div>
+    </div>
+    </div>
+
+    <div class="Product" id="Product">
+    <section class="products-section">
+        <p class="subtitle">Our Products</p>
+        <h1 class="title">Choose your water</h1>
+
+          <div class="products-grid">
+            <!-- Product 1 -->
+            <div class="product-card">
+                <img src="./3-600x600.jpg" alt="Water Set" class="product-img">
+                <h3 class="product-name">Water Set</h3>
+                <p class="product-desc">Duis et aliquam orci. Vivamus augue quam, ...</p>
+                <p class="price">$19.99</p>
+                <button class="btn">select options</button>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product-card">
+                
+                <img src="./5-600x600.jpg" alt="Lemon Mineral" class="product-img">
+                <h3 class="product-name">Lemon+Mineral</h3>
+                <p class="product-desc">Duis et aliquam orci. Vivamus augue quam, ...</p>
+                <p class="price">$6.99</p>
+                <button class="btn">add to cart</button>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product-card">
+                <img src="./7-600x600 - Copy.jpg" alt="Three Bottles" class="product-img">
+                <h3 class="product-name">Three bottles of mineral water</h3>
+                <p class="product-desc">Duis et aliquam orci. Vivamus augue quam, ...</p>
+                <p class="price">$14.00</p>
+                <button class="btn">add to cart</button>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="product-card">
+                <img src="./8-600x600.jpg" alt="Drop of Water" class="product-img">
+                <h3 class="product-name">Drop of water. Mineral</h3>
+                <p class="product-desc">Duis et aliquam orci. Vivamus augue quam, ...</p>
+                <p class="price">$6.75</p>
+                <button class="btn">add to cart</button>
+            </div>
+        </div>
+
+        <div class="all-products-btn">
+            <button>all products</button>
+        </div>
+    </section>
+</div>
+
+
+<div class="Blog" id="Blog">
+    <section class="mineral-section">
+    <p class="subtitle">What inside</p>
+    <h1 class="title">Mineral composition</h1>
+
+    <div class="composition-grid">
+        <div class="composition-item">
+            <h3>Calcium+ <span>5–12 mg/dm³</span></h3>
+            <p>Vestibulum non nisi tincidunt, pulvinar nibh sed, accumsan dui. In purus dolor.</p>
+        </div>
+        <div class="composition-item">
+            <h3>Chlorine <span>~46 mg/dm³</span></h3>
+            <p>Vestibulum non nisi tincidunt, pulvinar nibh sed, accumsan dui. In purus dolor.</p>
+        </div>
+        <div class="composition-item">
+            <h3>Magnesium <span>2–5 mg/dm³</span></h3>
+            <p>Vestibulum non nisi tincidunt, pulvinar nibh sed, accumsan dui. In purus dolor.</p>
+        </div>
+        <div class="composition-item">
+            <h3>Sourness <span>6,8–7,3</span></h3>
+            <p>Vestibulum non nisi tincidunt, pulvinar nibh sed, accumsan dui. In purus dolor.</p>
+        </div>
+        <div class="composition-item">
+            <h3>Sodium <span>20–25 mg/dm³</span></h3>
+            <p>Vestibulum non nisi tincidunt, pulvinar nibh sed, accumsan dui. In purus dolor.</p>
+        </div>
+        <div class="composition-item">
+            <h3>Mineralization <span>90–140 mg/dm³</span></h3>
+            <p>Vestibulum non nisi tincidunt, pulvinar nibh sed, accumsan dui. In purus dolor.</p>
+        </div>
+    </div>
+</section>
+</div>
+
+
+
+
+<div class="About" id="About">
+<section class="extract-section">
+    <p class="subtitle">Technology</p>
+    <h1 class="title">How we extract water</h1>
+    <p class="desc">
+        Suspendisse potenti. Vestibulum luctus justo sed nibh interdum, nec mollis sem convallis.
+        Sed placerat sem ante, ut aliquam mauris lacinia ac. Praesent in diam eros.
+    </p>
+
+    <div class="image-container">
+        <img src="./depositphotos_206643260-stock-photo-picturesque-landscape-upper-duden-waterfall.jpg" alt="Waterfall" class="cord-image">
+        </div>
+    </div>
+</section>
+</div>
+
+
+<link rel="stylesheet" href="./script.js">
+</body>
+</html>

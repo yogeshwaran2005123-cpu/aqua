@@ -1,0 +1,417 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Roboto, sans-serif;
+}
+
+body{
+    height: 100vh;
+    width: 100%;
+    background-size: cover;
+    background: linear-gradient(90deg, #0090dd, #00b5ee);
+
+    
+}
+
+.container{
+    height: 100%;
+    position: relative;
+}
+
+header{
+    height: 20%;
+    display: flex;
+    justify-content: center;
+}
+
+header nav{
+    max-width: 90%;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.brand{
+    color:  #0b3c6d;
+    font-size: 2rem;
+    font-weight: 900;
+}
+
+a{
+    text-decoration: none;
+}
+nav ul{
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 100%;
+    width: 50%;
+    padding: 0px 20px;
+}
+ul li{
+    padding: 20px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+ul a{
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.2rem;
+}
+
+a ion-icon{
+    padding: 0 5px;
+    color: white;
+    font-size: 1.8rem;
+}
+
+ul li :hover{
+     background: linear-gradient(90deg, #0090dd, #00b5ee);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+
+}
+
+.homepage{
+    height: 80%;
+    width: 90%;
+    
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 10px;
+}
+
+.homepage .leftcontent{
+    margin-left: 5%;
+    margin-bottom: 10%;
+    padding: 20px 40px;
+}
+
+.homepage .leftcontent h1{
+    font-size: 3rem;
+    font-weight: 750;
+    color: white;
+    
+}
+
+.homepage .leftcontent h2{
+    font-size: 3rem;
+    font-weight: 750;
+    color: #0b3c6d;
+}
+
+.homepage .leftcontent p{
+    color: white;
+
+}
+
+button{
+    padding: 10px 20px;
+    background-color: rgb(162, 218, 80);
+    border-radius: 20px;
+    cursor: pointer;
+    background: linear-gradient(#7bc143);
+}
+
+button :hover{
+    transition: .5s;
+    background-color: white;
+}
+.homepage .rightcontent{
+    margin-right: -10%;
+  
+    
+}
+
+img{
+    object-fit: cover;
+    max-width: 100%;
+    height: auto;
+    
+}
+
+h5{
+    justify-content: center;
+}
+
+
+
+
+
+
+.products-section {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.subtitle {
+    color: white;
+    font-size: 1rem;
+    margin-bottom: 5px;
+}
+
+.title {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #0b3c6d;
+    margin-bottom: 30px;
+}
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.product-card {
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    position: relative;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+}
+
+.product-img {
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 15px;
+}
+
+.product-name {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #0b3c6d;
+}
+
+.product-desc {
+    font-size: 0.9rem;
+    color: gray;
+    margin: 10px 0;
+}
+
+.price {
+    color: #7bc143;
+    font-size: 1.1rem;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.btn {
+    background: linear-gradient(90deg, #00a8ff, #00c6ff);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: linear-gradient(90deg, #0090dd, #00b5ee);
+}
+
+.sale-badge {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: #00a8ff;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 50px;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+.all-products-btn {
+    margin-top: 40px;
+}
+
+.all-products-btn button {
+    background: #003a80;
+    color: white;
+    padding: 10px 25px;
+    border-radius: 20px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.all-products-btn button:hover {
+    background: #002b60;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+.mineral-section {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.subtitle {
+    color: white;
+    font-size: 1rem;
+    margin-bottom: 5px;
+}
+
+.title {
+    font-size: 2.2rem;
+    font-weight: bold;
+    color: #0b3c6d;
+    margin-bottom: 40px;
+}
+
+.composition-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px 60px;
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: left;
+    border: 1px solid;
+    padding: 80px;
+    border-radius: 15px;
+    background-color: white;
+}
+
+.composition-item h3 {
+    color: #0b3c6d;
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.composition-item h3 span {
+    display: block;
+    color: #00a0c6;
+    font-size: 1rem;
+    font-weight: normal;
+    margin-top: 3px;
+}
+
+.composition-item p {
+    font-size: 0.9rem;
+    color: gray;
+    line-height: 1.4;
+}
+
+
+
+
+
+
+.extract-section {
+    text-align: center;
+    padding: 50px 20px;
+    background-repeat: repeat;
+    background-color: white;
+}
+
+.subtitle {
+    color: white;
+    font-size: 1rem;
+    margin-bottom: 5px;
+}
+
+.title {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #0b3c6d;
+    margin-bottom: 15px;
+}
+
+.desc {
+    font-size: 1rem;
+    color: #555;
+    max-width: 750px;
+    margin: 0 auto 40px;
+    line-height: 1.6;
+}
+
+.image-container {
+    position: relative;
+    display: inline-block;
+    max-width: 800px;
+    width: 100%;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.cord-image {
+    width: 100%;
+    display: block;
+}
+
+
+
+@media all and (max-width:480px){
+    .container nav{
+        display: flex;
+    }
+    nav{
+        position: relative;
+    }
+   .homepage{
+     align-items: center;
+     margin-top: 10%;
+   }
+   .homepage .leftcontent{
+        margin-left: 5%;
+        margin-bottom: 10%;
+   }
+    .homepage .leftcontent p{
+        display: none;
+    }
+
+    .homepage .leftcontent h1{
+        font-size: 1.5rem;
+        font-weight: 500;
+    }
+
+    .homepage .leftcontent h2{
+        font-size: 1.5rem;
+        font-weight: 500;
+    }
+    .img{
+        height: 70%;
+        width: 70%;
+    }
+    nav ul{
+        flex-direction: column;
+        display: none;
+       
+        position: absolute;
+        right: 5px;
+        top: 15px;
+        height: 300px;
+        width: 100%;
+        backdrop-filter: blur(5px);
+        z-index: 5px;
+    }
+
+
+
+
+}
